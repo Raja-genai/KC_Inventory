@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Vendor</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <div class="head"><h2>KAMAKSHI COLLECTIONS</h2></div>
+  <div class="section-title"><p>Add Vendor</p></div>
+
+  <div class="add_vendorform">
+    <form action="add_vendor.php" method="POST" class="add_productform">
+      <label for="vendor_name">Vendor Name:</label><br>
+      <input type="text" id="vendor_name" name="vendor_name" required><br>
+
+      <label for="contact_info">Contact Info:</label><br>
+      <input type="text" id="contact_info" name="contact_info" required><br>
+
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="3" required></textarea><br><br>
+
+      <input type="submit" value="Add Vendor">
+    </form>
+  </div>
+</body>
+</html>

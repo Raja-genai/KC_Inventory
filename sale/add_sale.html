@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Sale</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script>
+    function addRow() {
+      const table = document.getElementById("productsTable");
+      const row = table.insertRow();
+      row.innerHTML = `
+        <td><input type="text" name="product_id[]" required></td>
+        <td><input type="number" name="quantity[]" required></td>
+        <td><input type="number" name="price[]" required step="0.01"></td>
+      `;
+    }
+  </script>
+</head>
+<body>
+  <div class="head"><h2>KAMAKSHI COLLECTIONS</h2></div>
+  <div class="section-title"><p>Add Sale (Multiple Items)</p></div>
+
+  <div class="add_productdiv">
+    <form action="add_sale.php" method="POST" class="add_productform">
+      <label>Customer Name:</label><br>
+      <input type="ltext" name="customer_name" required><br>
+
+      <label>Customer Contact:</label><br>
+      <input type="text" name="customer_contact" required><br>
+
+      <label>Sale Date:</label><br>
+      <input type="date" name="sale_date" value="<?php echo date('Y-m-d'); ?>" required><br><br>
+
+      <table border="1" width="100%" id="productsTable">
+        <tr>
+          <th>Product ID</th>
+          <th>Quantity</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td><input type="text" name="product_id[]" required></td>
+          <td><input type="number" name="quantity[]" required></td>
+          <td><input type="number" name="price[]" required step="0.01"></td>
+        </tr>
+      </table>
+      <br>
+      <button type="button" onclick="addRow()">Add Another Product</button><br><br>
+      <input type="submit" value="Submit Sale">
+    </form>
+  </div>
+</body>
+</html>

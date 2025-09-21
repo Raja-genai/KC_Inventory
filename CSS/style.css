@@ -1,0 +1,124 @@
+body{
+    background-color: #fdf6f0;
+    margin: 0;
+    padding:0;
+}
+.headsection{
+    background-color:RGB(93,39,38);
+    color: RGB(254,254,251);
+    width:80%;
+    max-width: 700px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:  0 0 0  10px rgba(93,39,38,0.5) ;
+  
+}
+.navigation button{
+    background-color: #b8926a;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    width:100%;
+    cursor: pointer;
+    color: white;
+    margin: 5px;
+    transition: background-color 0.3s ease;
+
+}
+.navigation button:hover{
+    background-color: #8c6d4d;
+}
+.navigation{
+    width: 300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+    text-align: center;   
+}
+.head{
+    text-align: center;
+    color: #fdf6f0;
+    background-color: RGB(93,39,38);
+    width: 100%;
+    padding:20px 0;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin: 0;
+
+    
+}
+
+.section-title{
+    text-align: center; 
+    margin:50px; 
+    font-size: 30px; 
+    color: RGB(93,39,38); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    letter-spacing: 1px; 
+}
+.add_productdiv{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0 auto;
+    border: 2px solid RGB(200,156,89);
+    border-radius: 20px;
+    width:70%;
+      
+}
+.add_productform{
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto;
+    width:80%;
+    max-width: 600px;
+    font-size: 20px;
+    
+}
+.add_productform input[type="text"]{
+    font-size: 30px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    width:100%;
+}
+input[type="submit"]{
+    background-color: RGB(200,156,89);
+    width: 40%;
+    font-size: 20px;
+    margin: 10px auto;
+    border-radius: 8px;
+    border:none;
+    padding: 10px;
+    color:white
+}
+input[type="submit"]:hover {
+    background-color: #a67c52;
+}
+@media screen and (max-width: 600px) {
+    .add_productdiv {
+        width: 90%;
+    }
+}
+input[type="tel"]{
+    font-size: 30px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    width:100%;
+}
+/*
+        CSS FOR ADD SALE
+*/
+input[type="date"]{
+    font-size: 30px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    width:100%;
+}
+
